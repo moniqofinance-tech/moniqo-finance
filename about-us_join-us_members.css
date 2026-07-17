@@ -48,12 +48,12 @@ header {
 
 .logo a {
     display: inline-block;
-    height: 75px;
+    height: 65px;
     background-repeat: no-repeat;
-    width: 65px;
+    width: 52px;
     text-indent: -9990px;
     background-image: url("images/Icon.png");
-    background-size: 66px 80px;
+    background-size: 52px 65px;
     margin-left: 20px;
 
 }
@@ -69,8 +69,10 @@ header {
 /* nav */
 
 nav {
-    background-color: #c1c0a3;
-    padding: 13px;
+    background-color: #e3e3d6;
+    /* background-color: #f2f1e7; */
+
+    padding: 10px;
 }
 
 
@@ -116,7 +118,7 @@ a:hover {
     font-weight: 700;
     font-size: 3rem;
     text-align: center;
-    /* border: black solid 2px; */
+    border: black solid 2px;
 
 }
 
@@ -145,7 +147,7 @@ a:hover {
     margin: 0;
     position: relative;
     bottom: 1vw;
-    /* border: black solid 2px; */
+    border: rgb(0, 0, 0) solid 2px;
 
 }
 
@@ -188,39 +190,51 @@ a:hover {
     background-image: url("images/space.jpg");
     background-position: 50% 76%;
     filter: brightness(55%);
-    color: #dfd26f;
-    padding-bottom: 10vw;
-    padding-top: 10vw;
-    height: 100%;
+    color: #fbeb70;
+    height: 110vh;
     display: flex;
     justify-content: center;
-    padding: 0;
+    /* align-items: left; */
+    /* padding: 10vw 30vw 10vw 30vw; */
+    /* padding: 20px; */
+    /* display: flex; */
+    border: black solid 2px;
+
 }
 
-#Finance-Word {
-    font-style: italic;
-    font-weight: 400;
-}
+
 
 #Home-Title-Section .Heading {
-    font-weight: 450;
-    font-size: 4rem;
-    font-family: "Cormorant";
-    font-style: italic;
+    font-weight: 500;
+    font-size: 2.1rem;
+    font-family: "Playfair Display";
+    /* font-style: italic; */
     letter-spacing: 0.025em;
     margin-bottom: 1rem;
     opacity: 90%;
-    width: 50%;
+    width: 100%;
+    text-align: left;
+    padding-left: 18vw;
+    border: rgb(0, 0, 0) solid 2px;
+
 }
 
 .Nav-And-Centered-Section {
-    height: 80vh;
+    height: 110vh;
     display: flex;
     flex-direction: column;
+    
 }
 
 #Home-Sub-Text {
-    font-size: 1.2rem;
+    font-size: .9rem;
+    width: 62%;
+    text-align: left;
+    border: rgb(0, 0, 0) solid 2px;
+    width: 100%;
+    padding-left: 17vw;
+    padding-right: 15vw;
+    
 }
 
 #About-Us-Section {
